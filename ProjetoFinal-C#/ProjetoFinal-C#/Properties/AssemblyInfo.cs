@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // As informações gerais sobre um assembly são controladas por
 // conjunto de atributos. Altere estes valores de atributo para modificar as informações
 // associadas a um assembly.
-[assembly: AssemblyTitle("ProjetoFinal-C#")]
+[assembly: AssemblyTitle("EntreLivros")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("ReviOS 11 25.10")]
-[assembly: AssemblyProduct("ProjetoFinal-C#")]
+[assembly: AssemblyProduct("EntreLivros")]
 [assembly: AssemblyCopyright("Copyright © ReviOS 11 25.10 2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]

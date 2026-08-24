@@ -1,0 +1,57 @@
+# =============================================================
+# EntreLivros — .gitignore
+# Ignora arquivos de build, cache do Visual Studio e temporários
+# =============================================================
+
+# ---------- Visual Studio ----------
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.dbproj.schemaview
+*.pubxml.user
+
+# ---------- Saídas de compilação ----------
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# ---------- Pacotes NuGet ----------
+# O pacote System.Data.SQLite é restaurado automaticamente pelo
+# Visual Studio / NuGet (packages.config) na primeira compilação.
+[Pp]ackages/
+
+# ---------- Banco de dados gerado em tempo de execução ----------
+# O EntreLivrosDB.db é recriado automaticamente pelo sistema na
+# pasta do executável; apenas a cópia de demonstração na raiz do
+# repositório continua versionada.
+[Bb]in/*/*.db
+[Oo]bj/*/*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# ---------- Arquivos temporários / editor ----------
+*.tmp
+*.log
+*.bak
+*.cache
+~$*
+*.swp
+Thumbs.db
+.DS_Store
+
+# ---------- Resharper / Rider ----------
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# ---------- Outros ----------
+TestResults/
+*.publish.xml
